@@ -1,0 +1,15 @@
+{
+ "name": "Kulumbuluka",
+ "short_name": "Kulumbuluka",
+ "start_url": "/",
+ "display": "standalone",
+ "background_color": "#0C192D",
+ "theme_color": "#0C192D",
+ "icons": [
+  {
+   "src": "/assets/img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

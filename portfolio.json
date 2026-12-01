@@ -1,0 +1,153 @@
+{
+  "websites": [
+    {
+      "title": "Where every child leaps.",
+      "description": "A bold, energetic design for a school that runs from early childhood to Form 6. The headline animates in, and student, parent and teacher portals sit up front.",
+      "url": "portfolio/kpa-leaps.html",
+      "address": "kanyoka-prince-academy.example",
+      "colors": [
+        "#0a1f44",
+        "#ffc93c",
+        "#0d6b4b",
+        "#f2f5fb"
+      ],
+      "colorNames": "navy, yellow, green and pale blue",
+      "feature": true
+    },
+    {
+      "title": "A caring school where every child is known by name.",
+      "description": "Calm and trustworthy. Navy and gold with a classic serif headline, made to feel steady and welcoming to parents.",
+      "url": "portfolio/kpa-classic.html",
+      "address": "kanyoka-prince-academy.example",
+      "colors": [
+        "#17366a",
+        "#f2b705",
+        "#1f5a3f",
+        "#fbfaf6"
+      ],
+      "colorNames": "navy, gold, green and cream"
+    },
+    {
+      "title": "Learning with purpose. Character with care.",
+      "description": "Deep navy with gold accents and a warm display serif. Formal enough for a school, friendly enough for a parent.",
+      "url": "portfolio/kpa-purpose.html",
+      "address": "kanyoka-prince-academy.example",
+      "colors": [
+        "#13244B",
+        "#D8A22B",
+        "#1F4A33",
+        "#F5F6F2"
+      ],
+      "colorNames": "navy, gold, green and stone"
+    },
+    {
+      "title": "A school where every child is known by name.",
+      "description": "A softer, gentler design in lilac and mint with a rounded serif. It suits a nurturing school.",
+      "url": "portfolio/kpa-bright-minds.html",
+      "address": "kanyoka-prince-academy.example",
+      "colors": [
+        "#5a2d7a",
+        "#a95ecb",
+        "#e9dcf5",
+        "#3cc7a0"
+      ],
+      "colorNames": "purple, lilac and mint"
+    },
+    {
+      "title": "Where every child in Solwezi is known by name.",
+      "description": "Bright and friendly, with a handwritten touch in the headings. Blue, sunshine yellow and pink make it feel like a classroom wall.",
+      "url": "portfolio/kpa-playful.html",
+      "address": "kanyoka-prince-academy.example",
+      "colors": [
+        "#1e5bb8",
+        "#f6c52b",
+        "#df5a73",
+        "#f4f7fc"
+      ],
+      "colorNames": "blue, yellow and pink"
+    }
+  ],
+  "posterCategories": {
+    "admissions": "Admissions and classes",
+    "events": "School events",
+    "fees": "Fees and uniforms"
+  },
+  "posters": [
+    {
+      "title": "Back to school",
+      "category": "admissions",
+      "image": "assets/posters/back-to-school.webp",
+      "thumb": "assets/posters/back-to-school-sm.webp",
+      "alt": "Back to School poster with a smiling girl drawing in class and the line New term, new goals, bright futures",
+      "width": 720,
+      "height": 1018,
+      "home": true
+    },
+    {
+      "title": "Admissions open",
+      "category": "admissions",
+      "image": "assets/posters/admissions-open.webp",
+      "thumb": "assets/posters/admissions-open-sm.webp",
+      "alt": "Admissions Open flyer in green and gold for early childhood, primary and secondary, with a scan-to-apply QR code",
+      "width": 720,
+      "height": 1215
+    },
+    {
+      "title": "Annual graduation and prize-giving",
+      "category": "events",
+      "image": "assets/posters/graduation.webp",
+      "thumb": "assets/posters/graduation-sm.webp",
+      "alt": "Annual Graduation and Prize-giving Ceremony poster with a cheering graduate in a cap and blue sash",
+      "width": 720,
+      "height": 1018,
+      "home": true
+    },
+    {
+      "title": "School fees",
+      "category": "fees",
+      "image": "assets/posters/school-fees.webp",
+      "thumb": "assets/posters/school-fees-sm.webp",
+      "alt": "School Fees price poster showing tuition, PTA and activity, and exam and ID fees",
+      "width": 720,
+      "height": 964
+    },
+    {
+      "title": "Cultural Day and Exhibition",
+      "category": "events",
+      "image": "assets/posters/cultural-day.webp",
+      "thumb": "assets/posters/cultural-day-sm.webp",
+      "alt": "Cultural Day and Exhibition poster with pupils in uniform among traditional dancers",
+      "width": 720,
+      "height": 1018,
+      "home": true
+    },
+    {
+      "title": "Evening, weekend and holiday classes",
+      "category": "admissions",
+      "image": "assets/posters/evening-weekend-holiday-classes.webp",
+      "thumb": "assets/posters/evening-weekend-holiday-classes-sm.webp",
+      "alt": "Evening, Weekend and Holiday Classes poster with a smiling young woman in glasses",
+      "width": 720,
+      "height": 1018,
+      "home": true
+    },
+    {
+      "title": "School uniforms",
+      "category": "fees",
+      "image": "assets/posters/school-uniforms.webp",
+      "thumb": "assets/posters/school-uniforms-sm.webp",
+      "alt": "School Uniforms price poster showing a blue shirt, black jerseys and black trousers",
+      "width": 720,
+      "height": 964
+    },
+    {
+      "title": "Back to school, second version",
+      "category": "admissions",
+      "image": "assets/posters/back-to-school-2.webp",
+      "thumb": "assets/posters/back-to-school-2-sm.webp",
+      "alt": "Back to School poster with two pupils in purple uniforms reading together",
+      "width": 720,
+      "height": 1018
+    }
+  ]
+}
